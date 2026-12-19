@@ -1,13 +1,31 @@
 {
-  "date": "2026-11-07",
-  "totalPlanned": 1,
+  "date": "2026-12-19",
+  "totalPlanned": 4,
   "entries": [
     {
-      "id": "1794077205076-d5bawan",
-      "topicTitle": "Init Container and Startup Probe Patterns",
+      "id": "1797706004853-zlrwdf0",
+      "topicTitle": "Kubernetes Scheduling: Affinity and Anti-Affinity",
       "category": "Containerization",
+      "completed": false
+    },
+    {
+      "id": "1797706004853-5cdnark",
+      "topicTitle": "Synthetic Monitoring Architecture and Implementation",
+      "category": "Observability",
+      "completed": false
+    },
+    {
+      "id": "1797706004853-hqje5a4",
+      "topicTitle": "Cloud Compliance Architecture: SOC 2 and HIPAA",
+      "category": "Cloud Architecture",
+      "completed": false
+    },
+    {
+      "id": "1797706004853-oss8ni6",
+      "topicTitle": "Network Telemetry with gNMI and OpenConfig",
+      "category": "Networking",
       "completed": false
     }
   ],
-  "createdAt": "2026-11-07T18:46:45.076Z"
+  "createdAt": "2026-12-19T18:46:44.853Z"
 }
