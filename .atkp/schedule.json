@@ -1,31 +1,61 @@
 {
-  "date": "2026-12-19",
-  "totalPlanned": 4,
+  "date": "2026-12-26",
+  "totalPlanned": 9,
   "entries": [
     {
-      "id": "1797706004853-zlrwdf0",
-      "topicTitle": "Kubernetes Scheduling: Affinity and Anti-Affinity",
-      "category": "Containerization",
+      "id": "1798310804727-3uif433",
+      "topicTitle": "Step-Up Authentication Pattern Implementation",
+      "category": "Authentication & Authorization",
       "completed": false
     },
     {
-      "id": "1797706004853-5cdnark",
-      "topicTitle": "Synthetic Monitoring Architecture and Implementation",
-      "category": "Observability",
+      "id": "1798310804727-8xb0yxd",
+      "topicTitle": "OpenID Connect Discovery and Dynamic Registration",
+      "category": "Authentication & Authorization",
       "completed": false
     },
     {
-      "id": "1797706004853-hqje5a4",
-      "topicTitle": "Cloud Compliance Architecture: SOC 2 and HIPAA",
+      "id": "1798310804727-4o1y7ho",
+      "topicTitle": "Network Observability with eBPF",
+      "category": "Networking",
+      "completed": false
+    },
+    {
+      "id": "1798310804727-94vopg4",
+      "topicTitle": "GitOps for Infrastructure: Terraform + ArgoCD",
+      "category": "Infrastructure as Code",
+      "completed": false
+    },
+    {
+      "id": "1798310804727-lums10a",
+      "topicTitle": "Multi-Cloud Networking Architecture Patterns",
       "category": "Cloud Architecture",
       "completed": false
     },
     {
-      "id": "1797706004853-oss8ni6",
-      "topicTitle": "Network Telemetry with gNMI and OpenConfig",
+      "id": "1798310804727-hrhdprs",
+      "topicTitle": "Network Function Virtualization (NFV) Design",
       "category": "Networking",
+      "completed": false
+    },
+    {
+      "id": "1798310804727-0shzhif",
+      "topicTitle": "Spine-Leaf Data Center Network Topology",
+      "category": "Networking",
+      "completed": false
+    },
+    {
+      "id": "1798310804727-ru17r1w",
+      "topicTitle": "Race Condition Vulnerabilities in Web Applications",
+      "category": "Cybersecurity",
+      "completed": false
+    },
+    {
+      "id": "1798310804727-u7m5udq",
+      "topicTitle": "API Key Management and Rotation Strategies",
+      "category": "Authentication & Authorization",
       "completed": false
     }
   ],
-  "createdAt": "2026-12-19T18:46:44.853Z"
+  "createdAt": "2026-12-26T18:46:44.727Z"
 }
