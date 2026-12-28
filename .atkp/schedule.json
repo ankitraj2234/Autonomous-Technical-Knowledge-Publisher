@@ -1,67 +1,61 @@
 {
-  "date": "2026-12-27",
-  "totalPlanned": 10,
+  "date": "2026-12-28",
+  "totalPlanned": 9,
   "entries": [
     {
-      "id": "1798397204830-j3fwvv5",
-      "topicTitle": "MPLS Architecture and Traffic Engineering",
-      "category": "Networking",
-      "completed": false
-    },
-    {
-      "id": "1798397204830-xxrfgz2",
-      "topicTitle": "Consent Management Architecture for Privacy Compliance",
-      "category": "Authentication & Authorization",
-      "completed": false
-    },
-    {
-      "id": "1798397204830-te6niam",
-      "topicTitle": "Secrets Management Architecture and Vault Patterns",
-      "category": "Cybersecurity",
-      "completed": false
-    },
-    {
-      "id": "1798397204830-cauhlrf",
-      "topicTitle": "DNS Rebinding Attacks and Browser-Side Mitigations",
-      "category": "Cybersecurity",
-      "completed": false
-    },
-    {
-      "id": "1798397204830-oen37k4",
-      "topicTitle": "Leader Election Algorithms in Distributed Systems",
+      "id": "1798483604816-ywlw1io",
+      "topicTitle": "Bloom Filter Architecture and Applications",
       "category": "System Design",
       "completed": false
     },
     {
-      "id": "1798397204830-ffz17ni",
-      "topicTitle": "Cloud Resource Tagging Strategy and Governance",
-      "category": "Cloud Architecture",
+      "id": "1798483604816-3dqngw4",
+      "topicTitle": "SLI/SLO/SLA Definition and Error Budget Policies",
+      "category": "Observability",
       "completed": false
     },
     {
-      "id": "1798397204830-prowyph",
-      "topicTitle": "Kubernetes Ingress Architecture Comparison",
-      "category": "Containerization",
-      "completed": false
-    },
-    {
-      "id": "1798397204830-mxbo1nc",
-      "topicTitle": "Trunk-Based Development vs GitFlow Analysis",
+      "id": "1798483604816-buxl4y7",
+      "topicTitle": "Release Management Automation with Semantic Versioning",
       "category": "DevOps",
       "completed": false
     },
     {
-      "id": "1798397204830-l5jmfkd",
-      "topicTitle": "API Gateway Architecture Patterns and Rate Limiting",
-      "category": "Cloud Architecture",
+      "id": "1798483604816-a419ikv",
+      "topicTitle": "Kubernetes Multi-Cluster Federation",
+      "category": "Containerization",
       "completed": false
     },
     {
-      "id": "1798397204830-ex77tq0",
-      "topicTitle": "Infrastructure Dependency Graph Resolution",
-      "category": "Infrastructure as Code",
+      "id": "1798483604816-hl3a5mr",
+      "topicTitle": "Pod Security Standards and Admission Controllers",
+      "category": "Containerization",
+      "completed": false
+    },
+    {
+      "id": "1798483604816-y9ug7hk",
+      "topicTitle": "OAuth 2.0 Token Validation Workflow",
+      "category": "Authentication & Authorization",
+      "completed": false
+    },
+    {
+      "id": "1798483604816-htf80lf",
+      "topicTitle": "Continuous Profiling Architecture",
+      "category": "Observability",
+      "completed": false
+    },
+    {
+      "id": "1798483604816-zlzyk5e",
+      "topicTitle": "Network Traffic Analysis and DPI Architecture",
+      "category": "Networking",
+      "completed": false
+    },
+    {
+      "id": "1798483604816-0zyox8n",
+      "topicTitle": "Fine-Grained Authorization with Open Policy Agent",
+      "category": "Authentication & Authorization",
       "completed": false
     }
   ],
-  "createdAt": "2026-12-27T18:46:44.830Z"
+  "createdAt": "2026-12-28T18:46:44.816Z"
 }
