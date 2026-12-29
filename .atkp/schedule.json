@@ -1,61 +1,49 @@
 {
-  "date": "2026-12-28",
-  "totalPlanned": 9,
+  "date": "2026-12-29",
+  "totalPlanned": 7,
   "entries": [
     {
-      "id": "1798483604816-ywlw1io",
-      "topicTitle": "Bloom Filter Architecture and Applications",
-      "category": "System Design",
+      "id": "1798570004820-1beg6yb",
+      "topicTitle": "Service Mesh Data Plane Architecture",
+      "category": "Containerization",
       "completed": false
     },
     {
-      "id": "1798483604816-3dqngw4",
-      "topicTitle": "SLI/SLO/SLA Definition and Error Budget Policies",
-      "category": "Observability",
+      "id": "1798570004820-j9k2dzq",
+      "topicTitle": "Container Networking: Bridge vs Overlay vs Host",
+      "category": "Containerization",
       "completed": false
     },
     {
-      "id": "1798483604816-buxl4y7",
-      "topicTitle": "Release Management Automation with Semantic Versioning",
+      "id": "1798570004820-qjidvvl",
+      "topicTitle": "SSRF Exploitation Techniques in Cloud Environments",
+      "category": "Cybersecurity",
+      "completed": false
+    },
+    {
+      "id": "1798570004820-yav95oz",
+      "topicTitle": "Event-Driven Architecture with EventBridge and SNS",
+      "category": "Cloud Architecture",
+      "completed": false
+    },
+    {
+      "id": "1798570004820-agl3nqy",
+      "topicTitle": "Build Caching Strategies for Faster CI/CD",
       "category": "DevOps",
       "completed": false
     },
     {
-      "id": "1798483604816-a419ikv",
-      "topicTitle": "Kubernetes Multi-Cluster Federation",
-      "category": "Containerization",
-      "completed": false
-    },
-    {
-      "id": "1798483604816-hl3a5mr",
-      "topicTitle": "Pod Security Standards and Admission Controllers",
-      "category": "Containerization",
-      "completed": false
-    },
-    {
-      "id": "1798483604816-y9ug7hk",
-      "topicTitle": "OAuth 2.0 Token Validation Workflow",
-      "category": "Authentication & Authorization",
-      "completed": false
-    },
-    {
-      "id": "1798483604816-htf80lf",
-      "topicTitle": "Continuous Profiling Architecture",
+      "id": "1798570004820-vcgd9bo",
+      "topicTitle": "Anomaly Detection in Time-Series Metrics",
       "category": "Observability",
       "completed": false
     },
     {
-      "id": "1798483604816-zlzyk5e",
-      "topicTitle": "Network Traffic Analysis and DPI Architecture",
-      "category": "Networking",
-      "completed": false
-    },
-    {
-      "id": "1798483604816-0zyox8n",
-      "topicTitle": "Fine-Grained Authorization with Open Policy Agent",
-      "category": "Authentication & Authorization",
+      "id": "1798570004820-d2t2cw6",
+      "topicTitle": "Object Storage Consistency Models and CAP Trade-offs",
+      "category": "Cloud Architecture",
       "completed": false
     }
   ],
-  "createdAt": "2026-12-28T18:46:44.816Z"
+  "createdAt": "2026-12-29T18:46:44.820Z"
 }
