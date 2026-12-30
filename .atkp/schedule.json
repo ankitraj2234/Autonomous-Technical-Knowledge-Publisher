@@ -1,49 +1,13 @@
 {
-  "date": "2026-12-29",
-  "totalPlanned": 7,
+  "date": "2026-12-30",
+  "totalPlanned": 1,
   "entries": [
     {
-      "id": "1798570004820-1beg6yb",
-      "topicTitle": "Service Mesh Data Plane Architecture",
+      "id": "1798656404838-p7mil9e",
+      "topicTitle": "Kubernetes Operator Pattern Implementation",
       "category": "Containerization",
-      "completed": false
-    },
-    {
-      "id": "1798570004820-j9k2dzq",
-      "topicTitle": "Container Networking: Bridge vs Overlay vs Host",
-      "category": "Containerization",
-      "completed": false
-    },
-    {
-      "id": "1798570004820-qjidvvl",
-      "topicTitle": "SSRF Exploitation Techniques in Cloud Environments",
-      "category": "Cybersecurity",
-      "completed": false
-    },
-    {
-      "id": "1798570004820-yav95oz",
-      "topicTitle": "Event-Driven Architecture with EventBridge and SNS",
-      "category": "Cloud Architecture",
-      "completed": false
-    },
-    {
-      "id": "1798570004820-agl3nqy",
-      "topicTitle": "Build Caching Strategies for Faster CI/CD",
-      "category": "DevOps",
-      "completed": false
-    },
-    {
-      "id": "1798570004820-vcgd9bo",
-      "topicTitle": "Anomaly Detection in Time-Series Metrics",
-      "category": "Observability",
-      "completed": false
-    },
-    {
-      "id": "1798570004820-d2t2cw6",
-      "topicTitle": "Object Storage Consistency Models and CAP Trade-offs",
-      "category": "Cloud Architecture",
       "completed": false
     }
   ],
-  "createdAt": "2026-12-29T18:46:44.820Z"
+  "createdAt": "2026-12-30T18:46:44.838Z"
 }
