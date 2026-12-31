@@ -1,13 +1,55 @@
 {
-  "date": "2026-12-30",
-  "totalPlanned": 1,
+  "date": "2026-12-31",
+  "totalPlanned": 8,
   "entries": [
     {
-      "id": "1798656404838-p7mil9e",
-      "topicTitle": "Kubernetes Operator Pattern Implementation",
+      "id": "1798742804863-lnfw58c",
+      "topicTitle": "BGP Route Hijacking: Detection and Prevention",
+      "category": "Networking",
+      "completed": false
+    },
+    {
+      "id": "1798742804863-qgck7f4",
+      "topicTitle": "Identity Federation Architecture Across Organizations",
+      "category": "Authentication & Authorization",
+      "completed": false
+    },
+    {
+      "id": "1798742804863-1b67wz3",
+      "topicTitle": "Write-Ahead Logging (WAL) in Database Systems",
+      "category": "System Design",
+      "completed": false
+    },
+    {
+      "id": "1798742804863-alu9o2u",
+      "topicTitle": "Cloud Resource Tagging Strategy and Governance",
+      "category": "Cloud Architecture",
+      "completed": false
+    },
+    {
+      "id": "1798742804863-44r4eiz",
+      "topicTitle": "Artifact Repository Management with Nexus/Artifactory",
+      "category": "DevOps",
+      "completed": false
+    },
+    {
+      "id": "1798742804863-onjwt75",
+      "topicTitle": "GitOps for Infrastructure: Terraform + ArgoCD",
+      "category": "Infrastructure as Code",
+      "completed": false
+    },
+    {
+      "id": "1798742804863-xeq68sc",
+      "topicTitle": "WireGuard VPN Architecture and Performance",
+      "category": "Networking",
+      "completed": false
+    },
+    {
+      "id": "1798742804863-whig3ol",
+      "topicTitle": "Pod Disruption Budget and Graceful Shutdown",
       "category": "Containerization",
       "completed": false
     }
   ],
-  "createdAt": "2026-12-30T18:46:44.838Z"
+  "createdAt": "2026-12-31T18:46:44.863Z"
 }
