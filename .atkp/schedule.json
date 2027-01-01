@@ -1,55 +1,37 @@
 {
-  "date": "2026-12-31",
-  "totalPlanned": 8,
+  "date": "2027-01-01",
+  "totalPlanned": 5,
   "entries": [
     {
-      "id": "1798742804863-lnfw58c",
-      "topicTitle": "BGP Route Hijacking: Detection and Prevention",
-      "category": "Networking",
-      "completed": false
-    },
-    {
-      "id": "1798742804863-qgck7f4",
-      "topicTitle": "Identity Federation Architecture Across Organizations",
-      "category": "Authentication & Authorization",
-      "completed": false
-    },
-    {
-      "id": "1798742804863-1b67wz3",
-      "topicTitle": "Write-Ahead Logging (WAL) in Database Systems",
-      "category": "System Design",
-      "completed": false
-    },
-    {
-      "id": "1798742804863-alu9o2u",
-      "topicTitle": "Cloud Resource Tagging Strategy and Governance",
+      "id": "1798829204804-iss69hw",
+      "topicTitle": "Data Lake Architecture: Medallion Pattern Implementation",
       "category": "Cloud Architecture",
       "completed": false
     },
     {
-      "id": "1798742804863-44r4eiz",
-      "topicTitle": "Artifact Repository Management with Nexus/Artifactory",
-      "category": "DevOps",
+      "id": "1798829204804-dccn1hl",
+      "topicTitle": "SSRF Exploitation Techniques in Cloud Environments",
+      "category": "Cybersecurity",
       "completed": false
     },
     {
-      "id": "1798742804863-onjwt75",
-      "topicTitle": "GitOps for Infrastructure: Terraform + ArgoCD",
-      "category": "Infrastructure as Code",
+      "id": "1798829204804-f1xwrb4",
+      "topicTitle": "Message Queue Architecture: Kafka vs RabbitMQ vs Pulsar",
+      "category": "System Design",
       "completed": false
     },
     {
-      "id": "1798742804863-xeq68sc",
-      "topicTitle": "WireGuard VPN Architecture and Performance",
-      "category": "Networking",
+      "id": "1798829204804-u5po15z",
+      "topicTitle": "Browser Security Model: Same-Origin Policy Internals",
+      "category": "Cybersecurity",
       "completed": false
     },
     {
-      "id": "1798742804863-whig3ol",
-      "topicTitle": "Pod Disruption Budget and Graceful Shutdown",
-      "category": "Containerization",
+      "id": "1798829204804-y6g33rk",
+      "topicTitle": "API Authentication Patterns: Bearer vs MAC vs HMAC",
+      "category": "Authentication & Authorization",
       "completed": false
     }
   ],
-  "createdAt": "2026-12-31T18:46:44.863Z"
+  "createdAt": "2027-01-01T18:46:44.804Z"
 }
