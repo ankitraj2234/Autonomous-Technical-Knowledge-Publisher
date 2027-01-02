@@ -1,37 +1,37 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "totalPlanned": 5,
   "entries": [
     {
-      "id": "1798829204804-iss69hw",
-      "topicTitle": "Data Lake Architecture: Medallion Pattern Implementation",
-      "category": "Cloud Architecture",
-      "completed": false
-    },
-    {
-      "id": "1798829204804-dccn1hl",
-      "topicTitle": "SSRF Exploitation Techniques in Cloud Environments",
-      "category": "Cybersecurity",
-      "completed": false
-    },
-    {
-      "id": "1798829204804-f1xwrb4",
-      "topicTitle": "Message Queue Architecture: Kafka vs RabbitMQ vs Pulsar",
+      "id": "1798915604724-836vvau",
+      "topicTitle": "Notification System Architecture at Scale",
       "category": "System Design",
       "completed": false
     },
     {
-      "id": "1798829204804-u5po15z",
-      "topicTitle": "Browser Security Model: Same-Origin Policy Internals",
+      "id": "1798915604724-atvrw9a",
+      "topicTitle": "Incident Response Automation with SOAR Platforms",
       "category": "Cybersecurity",
       "completed": false
     },
     {
-      "id": "1798829204804-y6g33rk",
-      "topicTitle": "API Authentication Patterns: Bearer vs MAC vs HMAC",
-      "category": "Authentication & Authorization",
+      "id": "1798915604724-g2njcc9",
+      "topicTitle": "Object Storage Consistency Models and CAP Trade-offs",
+      "category": "Cloud Architecture",
+      "completed": false
+    },
+    {
+      "id": "1798915604724-89789o3",
+      "topicTitle": "Certificate Transparency Logs and CT Monitoring",
+      "category": "Cybersecurity",
+      "completed": false
+    },
+    {
+      "id": "1798915604724-0gbgta8",
+      "topicTitle": "Cloud-Native Pub/Sub Architecture Patterns",
+      "category": "Cloud Architecture",
       "completed": false
     }
   ],
-  "createdAt": "2027-01-01T18:46:44.804Z"
+  "createdAt": "2027-01-02T18:46:44.724Z"
 }
